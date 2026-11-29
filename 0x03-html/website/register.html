@@ -24,7 +24,114 @@
     <section>
         <h2>Become a Library Member</h2>
         <p>Register to join Jimma Community Library and access our learning resources.</p>
+
+<form action="/submit" method="post">
+
+    <fieldset>
+        <legend>Personal Information</legend>
+
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname"
+               minlength="2" maxlength="50" required>
+        <br><br>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone">
+        <br><br>
+
+        <label for="birthdate">Date of Birth:</label>
+        <input type="date" id="birthdate" name="birthdate"
+               min="1950-01-01" max="2020-12-31">
+        <br><br>
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="5" max="100">
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend>Account Information</legend>
+
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username"
+               pattern="[A-Za-z0-9]{4,16}"
+               title="Username must contain 4 to 16 letters or numbers."
+               required>
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password"
+               minlength="8" required>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend>Membership Type</legend>
+
+        <input type="radio" id="student" name="membership" value="student" required>
+        <label for="student">Student</label>
+
+        <input type="radio" id="regular" name="membership" value="regular">
+        <label for="regular">Regular Member</label>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend>Interests and Agreement</legend>
+
+        <input type="checkbox" id="reading" name="interests" value="reading">
+        <label for="reading">Reading</label>
+
+        <input type="checkbox" id="computer" name="interests" value="computer">
+        <label for="computer">Computer Training</label>
+
+        <br><br>
+
+        <input type="checkbox" id="agreement" name="agreement" value="yes" required>
+        <label for="agreement">I agree to the library membership rules.</label>
+    </fieldset>
+
+    <br>
+
+    <label for="education">Education Level:</label>
+    <select id="education" name="education" required>
+        <option value="" selected disabled>Select your education level</option>
+        <option value="primary">Primary School</option>
+        <option value="secondary">Secondary School</option>
+        <option value="university">University</option>
+        <option value="other">Other</option>
+    </select>
+
+    <br><br>
+
+    <label for="message">Additional Information:</label>
+    <br>
+    <textarea id="message" name="message" rows="5" maxlength="300"></textarea>
+
+    <br><br>
+
+    <button type="submit">Register</button>
+    <button type="reset">Reset</button>
+
+</form>
+
     </section>
+<section>
+    <h2>Search Library Resources</h2>
+
+    <form action="register.html" method="get">
+        <label for="search">Search:</label>
+        <input type="text" id="search" name="q" required>
+        <button type="submit">Search</button>
+    </form>
+</section>
 </main>
 
 <footer>
