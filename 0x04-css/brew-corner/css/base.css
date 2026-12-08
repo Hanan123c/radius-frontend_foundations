@@ -1,0 +1,66 @@
+
+/* Apply border-box to all elements */
+* {
+    box-sizing: border-box;
+}
+
+/* Type selector */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f0e8;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Class selector */
+.site-header {
+    background-color: #4b2e2e;
+    padding: 15px;
+    margin-bottom: 25px;
+}
+
+.site-nav {
+    text-align: center;
+}
+
+.nav-link {
+    display: inline-block;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+/* ID selector */
+#welcome {
+    text-align: center;
+    color: #4b2e2e;
+    margin-bottom: 30px;
+}
+
+/* Menu cards */
+.menu-card {
+    background-color: white;
+    padding: 20px;
+    border: 2px solid #c49a6c;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+/* Descendant selector */
+.menu-card p {
+    color: #795548;
+}
+
+/* General paragraph selector */
+p {
+    color: #333;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 30px;
+}
+
