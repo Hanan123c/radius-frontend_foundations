@@ -1,0 +1,56 @@
+
+/* Navigation styling */
+.nav-link {
+    color: white;
+    padding: 0.8em 1.5em;
+    font-size: 1rem;
+}
+
+/* Hero banner */
+.hero {
+    height: 200px;
+    background-image: url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1200");
+    background-size: cover;
+    background-position: center;
+    background-color: hsl(25, 35%, 30%);
+    margin-bottom: 25px;
+}
+
+/* Menu cards */
+.menu-card {
+    background-color: #fffaf2;
+    border: 2px solid rgb(196, 154, 108);
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Card headings */
+.menu-card h2 {
+    font-size: 1.5rem;
+}
+
+/* Avatar */
+.avatar {
+    width: 80px;
+    height: 80px;
+    background-color: #c49a6c;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+/* Specials section */
+.specials {
+    height: 120px;
+    border: 2px solid #4b2e2e;
+    overflow: auto;
+    padding: 15px;
+    margin: 25px auto;
+    max-width: 600px;
+    background-color: white;
+}
+
+/* Text color using a keyword */
+.specials h2 {
+    color: brown;
+}
+
